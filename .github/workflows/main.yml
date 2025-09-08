@@ -1,11 +1,7 @@
-on:
-  push:
-    branches:
-      - master
-
+on: push
 jobs:
   contrib-readme-job:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     name: A job to automate contrib in readme
     steps:
       - name: Contribute List
